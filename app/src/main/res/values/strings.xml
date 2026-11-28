@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">ShutterPose</string>
+    <string name="tagline">Poses, angles and lighting for every shoot</string>
+    <string name="nav_home">Explore</string>
+    <string name="nav_search">Search</string>
+    <string name="nav_saved">Saved</string>
+    <string name="search_placeholder">Search poses, angles, lighting, tips…</string>
+    <string name="open_google_images">Google Images</string>
+    <string name="open_pinterest">Pinterest</string>
+    <string name="section_posing_direction">Posing Direction</string>
+    <string name="section_pro_tip">Practical Pro Tip</string>
+    <string name="section_references">Real Photo References</string>
+    <string name="label_framing">Framing</string>
+    <string name="label_angle">Angle</string>
+    <string name="label_height">Height</string>
+    <string name="saved_empty_title">No saved frames yet</string>
+    <string name="saved_empty_subtitle">Tap the heart on any pose, camera move, or lighting setup to build your shoot shot-list.</string>
+    <string name="search_empty_title">No matching ideas found</string>
+    <string name="search_empty_subtitle">Try searching for veil, golden hour, low angle, drone, or reel transitions.</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_save">Save to favourites</string>
+    <string name="cd_unsave">Remove from favourites</string>
+    <string name="cd_toggle_theme">Switch light or dark theme</string>
+    <string name="cd_toggle_grid">Toggle viewfinder grid</string>
+    <string name="cd_clear_search">Clear search</string>
+    <string name="error_no_browser">No browser app found to open reference link.</string>
+</resources>

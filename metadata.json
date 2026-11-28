@@ -1,0 +1,6 @@
+{
+  "name": "ShutterPose",
+  "description": "Poses, angles and lighting for every shoot. A pocket photography and cinematography guide with stick-figure diagrams, framing notes, and one-tap photo references.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
